@@ -1,0 +1,7 @@
+Loan Underwriting Policy:
+• loan_percent_income > 40%: Manual review required
+• credit_score < 600: High-risk segment
+• previous_loan_defaults_on_file = "Yes": Escalate immediately
+• Risk score > 0.7: Risk Committee approval
+
+Escalation: Junior → Senior → Risk Team

@@ -1,0 +1,5 @@
+ऋण स्वीकृति नीति:
+• loan_percent_income > 40%: मैनुअल समीक्षा आवश्यक
+• credit_score < 600: उच्च जोखिम
+• previous_loan_defaults_on_file = "Yes": तुरंत एस्केलेट करें
+• Risk score > 0.7: रिस्क कमेटी अनुमोदन

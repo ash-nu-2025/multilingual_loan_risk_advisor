@@ -1,0 +1,5 @@
+Política de Préstamos:
+• loan_percent_income > 40%: Revisión manual
+• credit_score < 600: Alto riesgo
+• previous_loan_defaults_on_file = "Yes": Escalamiento inmediato
+• Risk score > 0.7: Comité de Riesgo

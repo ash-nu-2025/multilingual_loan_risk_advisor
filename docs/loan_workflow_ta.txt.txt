@@ -1,0 +1,5 @@
+கடன் அனுமதி கொள்கை:
+• loan_percent_income > 40%: கையால் மறுஆய்வு
+• credit_score < 600: உயர் ஆபத்து
+• previous_loan_defaults_on_file = "Yes": உடனடி மேல்முறையீடு
+• Risk score > 0.7: ஆபத்து கமிட்டி
